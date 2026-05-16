@@ -1,9 +1,10 @@
 from groq import Groq
 from dotenv import load_dotenv
 import os
-# Paste your API key here
 
+# Paste your API key here
 load_dotenv()
+
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
 # This stores the conversation history
